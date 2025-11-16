@@ -1,0 +1,244 @@
+ <!DOCTYPE html>
+<html dir="ltr" lang="en-US"><head><!-- Created by Artisteer v4.1.0.60046 -->
+    <meta charset="utf-8">
+    <title></title>
+    <meta name="viewport" content="initial-scale = 1.0, maximum-scale = 1.0, user-scalable = no, width = device-width">
+
+    <!--[if lt IE 9]><script src="https://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+    <link rel="stylesheet" href="style.css" media="screen">
+    <!--[if lte IE 7]><link rel="stylesheet" href="style.ie7.css" media="screen" /><![endif]-->
+    <link rel="stylesheet" href="style.responsive.css" media="all">
+
+
+    <script src="jquery.js"></script>
+    <script src="script.js"></script>
+    <script src="script.responsive.js"></script>
+	<style>
+.tooltip {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+ 
+.tooltiptext {
+  visibility: hidden;
+  width: 120px;
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  padding: 5px;
+  border-radius: 5px;
+ 
+  position: absolute;
+  z-index: 1;
+  bottom: 30%; /* Расположение подсказки относительно основного текста */
+  left: 10%;
+  margin-left: -10px; /* Центрирование подсказки */
+ 
+  opacity: 0; /* Начальная прозрачность */
+  transition: opacity 0.3s; /* Плавное появление */
+}
+ 
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
+</style>
+
+	<script>
+document.addEventListener('DOMContentLoaded', function() {
+  // Проверяем, есть ли в адресе якорь (например, #_6)
+  const hash = window.location.hash;
+  
+  if (hash && hash.startsWith('#_')) {
+    // Извлекаем номер, например, из "_6" → "6"
+    const num = hash.substring(2);
+    const textDiv = document.getElementById('text' + num);
+    
+    if (textDiv) {
+      textDiv.style.display = 'block'; // открываем
+      // Если нужно, можно прокрутить к нему
+      textDiv.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+});
+</script>
+ 
+<meta name="description" content="Description">
+<meta name="keywords" content="Keywords">
+
+
+</head>
+<body>
+<div id="art-main">
+<header class="art-header">
+
+    <div class="art-shapes">
+        <div class="art-textblock art-object1453575767" data-left="93.29%">
+        <div class="art-object1453575767-text-container">
+        <div class="art-object1453575767-text"><p></p></div>
+    </div>
+    
+</div>
+            </div>
+
+<h1 class="art-headline" data-left="99.75%">
+    <a href="#"></a>
+</h1>
+
+
+
+
+
+                
+                    
+</header>
+<nav class="art-nav">
+    <ul class="art-hmenu"><li><a href="../indexpo.html">ГЛАВНАЯ СТРАНИЦА</a></li><li><a href="about.html" class="">О РЕКОМЕНДАЦИЯХ</a></li><li><a href="sod.html" class="">СОДЕРЖАНИЕ</a></li><li><a href="avtor.html">ОБ АВТОРАХ</a></li></ul> 
+    </nav>
+<div class="art-sheet clearfix">
+            <div class="art-layout-wrapper">
+                <div class="art-content-layout">
+                    <div class="art-content-layout-row">
+                        <div class="art-layout-cell art-content"><article class="art-post art-article">
+                                <h2 class="art-postheader">ГЛОССАРИЙ</h2>
+                                                
+                <div class="art-postcontent art-postcontent-0 clearfix">
+	  
+ 
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f9f9f9;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .search-box {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    input[type="text"] {
+      width: 50%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .glossary {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.02);
+    }
+    .term {
+      font-weight: bold;
+      color: #2113ce;
+      margin-bottom: 8px;
+	  text-transform: uppercase;
+    }
+    .definition {
+      color: #555;
+      font-size: 14px;
+      text-align: justify;
+    }
+  </style>
+ 
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Поиск термина или определения...">
+  </div>
+  <div class="glossary" id="glossary"></div>
+
+  <script>
+    const data = [
+     {term: "Адаптированная методика", def: "упрощённый вариант диагностических инструментов, используемых для работы с детьми с интеллектуальными нарушениями, включающий простую лексику и наглядные материалы."},
+{term: "Анализ интересов и склонностей", def: "процесс выявления предпочтений ребёнка через наблюдение, беседы, анкетирование и использование карточек профессий."},
+{term: "Беседы о мире профессий", def: "профориентационная форма работы, когда педагог или психолог рассказывает о профессиях, их особенностях и требованиях."},
+{term: "Внеурочная деятельность", def: "мероприятия вне учебного расписания (мастерские, кружки), развивающие интерес к труду и профессиям."},
+{term: "Год рабочих профессий", def: "инициатива, направленная на повышение престижа рабочих специальностей и развитие системы профессионального образования."},
+{term: "Диагностика профориентации", def: "исследование уровня развития, интересов и склонностей учащихся с нарушениями интеллекта для выбора профессии."},
+{term: "Диагностические тесты", def: "специальные задания и методики для оценки профессиональных предпочтений, способностей и возможностей ребёнка."},
+{term: "Дефектолог", def: "специалист, работающий с детьми с интеллектуальными нарушениями, развивающий их познавательные, социальные и трудовые навыки."},
+{term: "Жизненные компетенции", def: "умения и навыки, необходимые человеку для самостоятельного решения повседневных задач и успешной жизни в обществе."},
+{term: "Индивидуальный подход", def: "принцип, при котором учитываются личные особенности восприятия, памяти, внимания и мышления ребёнка."},
+{term: "Инклюзивное образование", def: "подход, обеспечивающий равные возможности обучения для всех учеников, включая детей с нарушениями интеллекта."},
+{term: "Инклюзивные условия", def: "адаптированные формы обучения, труда или социальной деятельности, обеспечивающие участие лиц с ограниченными возможностями развития."},
+{term: "Интеграция в общество", def: "процесс включения выпускников с нарушениями интеллекта в активную социальную и профессиональную жизнь."},
+{term: "Категориальная соотнесённость по Климову", def: "отнесение ребёнка к типу профессий (человек-человек, человек-природа и др.) по результатам опросника."},
+{term: "Когнитивная сфера", def: "область психических процессов, связанных с восприятием, памятью, вниманием и мышлением."},
+{term: "Методика Е.А. Климова", def: "дифференциально-диагностический опросник для определения профессиональных интересов и склонностей."},
+{term: "Наблюдение", def: "метод диагностики, заключающийся в оценке поведения, моторики и трудовой активности ребёнка."},
+{term: "Нарушения интеллекта", def: "особенности психического развития, сопровождающиеся снижением познавательных функций и трудностями адаптации."},
+{term: "Осознанный выбор профессии", def: "принятие решения о профессиональном пути на основе возможностей, склонностей и информации о профессиях."},
+{term: "Педагог-дефектолог", def: "педагог, обеспечивающий коррекцию и развитие детей с интеллектуальными нарушениями."},
+{term: "ПМПК", def: "орган, определяющий особенности обучения и поддержки детей с ООП и дающий рекомендации педагогам и родителям."},
+{term: "Постинтернатное сопровождение", def: "система поддержки выпускников коррекционных учреждений после школы для успешной социализации и трудоустройства."},
+{term: "Профессиональная неопределённость", def: "состояние неуверенности или отсутствия ясного понимания относительно выбора профессии."},
+{term: "Профессиональное самоопределение", def: "процесс осознанного выбора профессии с учётом интересов, способностей и требований рынка труда."},
+{term: "Профориентация", def: "система мер и мероприятий для помощи обучающимся в выборе профессии."},
+{term: "Психиатр", def: "специалист, оценивающий эмоционально-волевую сферу, адаптацию и психическое состояние ребёнка."},
+{term: "Психолого-педагогическое обследование", def: "комплексное изучение особенностей развития ребёнка для выявления возможностей, интересов и склонностей."},
+{term: "Социальная адаптация", def: "процесс приспособления человека к условиям жизни в обществе, включая развитие социальных и трудовых навыков."},
+{term: "Социально-трудовая адаптация", def: "процесс подготовки и включения человека в трудовую деятельность с учётом его особенностей."},
+{term: "Социальные партнёры", def: "организации и предприятия, сотрудничающие со школами в вопросах профориентации и трудоустройства."},
+{term: "Терапевт", def: "врач, оценивающий физическое здоровье ребёнка и дающий рекомендации по видам труда."},
+{term: "Трудовые навыки", def: "умения, формируемые у ребёнка для выполнения трудовых операций."},
+{term: "Трудовые пробы", def: "практическое знакомство обучающихся с видами деятельности для оценки интереса и возможностей."},
+{term: "Ярмарки профессий", def: "мероприятия, где представлены разные профессии, их особенности и перспективы трудоустройства."}
+
+    ];
+
+    const glossary = document.getElementById("glossary");
+
+    function render(dataToRender) {
+      glossary.innerHTML = "";
+      dataToRender.forEach(item => {
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `<div class='term'>${item.term}</div><div class='definition'>${item.def}</div>`;
+        glossary.appendChild(card);
+      });
+    }
+
+    document.getElementById("searchInput").addEventListener("input", function() {
+      const q = this.value.toLowerCase();
+      const filtered = data.filter(d => d.term.toLowerCase().includes(q) || d.def.toLowerCase().includes(q));
+      render(filtered);
+    });
+
+    render(data);
+  </script>
+ 
+
+		 
+				
+				
+</div>
+           				
+
+
+                              
+                
+
+</div>
+                    </div>
+              <footer class="art-footer">
+<p>Дюсембекова Ляззат Майлыбаевна, Досова Асель Нуркеновна, Пиджигитова Алтынай Темирбекова</p><br clear="all">
+</footer>
+
+    </div>
+    
+</div>
+
+
+</body></html>
